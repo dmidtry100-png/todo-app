@@ -29,6 +29,10 @@ Add your link here after deploy.
 
 Add screenshot here.
 
+## Live Demo
+
+https://yourusername.github.io/todo-app/
+
 ## Author
 
 Dmitry
