@@ -31,7 +31,7 @@ Add screenshot here.
 
 ## Live Demo
 
-https://yourusername.github.io/todo-app/
+ https://dmidtry100-png.github.io/Todo-app/
 
 ## Author
 
