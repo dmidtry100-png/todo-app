@@ -33,6 +33,10 @@ Add screenshot here.
 
  https://dmidtry100-png.github.io/Todo-app/
 
+## Screenshot
+
+![Todo App](./screenshot.png)
+
 ## Author
 
 Dmitry
