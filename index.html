@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./styles/variables.css" />
+    <link rel="stylesheet" href="./styles/base.css" />
+    <link rel="stylesheet" href="./styles/layout.css" />
+    <link rel="stylesheet" href="./styles/components.css" />
+    <title>Todo с приоритетами</title>
+  </head>
+  <body>
+    <main class="app">
+      <section class="todo">
+        <header class="todo__header">
+          <h1 class="todo__title">Todo App</h1>
+          <button class="theme-toggle" id="theme-toggle">🌙</button>
+        </header>
+
+        <div class="todo__form" id="todo-form"></div>
+
+        <div class="filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+
+          <button class="filter-btn" data-filter="active">Active</button>
+
+          <button class="filter-btn" data-filter="completed">Completed</button>
+        </div>
+
+        <div class="todo-stats">
+          <p class="todo-stats__item">
+            Active:
+            <span id="active-count">0</span>
+          </p>
+
+          <p class="todo-stats__item">
+            Completed:
+            <span id="completed-count">0</span>
+          </p>
+        </div>
+
+        <div class="todo-actions">
+          <button id="clear-completed">Clear completed</button>
+        </div>
+
+        <ul class="todo__list" id="todo-list"></ul>
+
+        <div class="todo-empty" id="todo-empty">
+          <p class="todo-empty__icon">📝</p>
+          <p class="todo-empty__text">No tasks yet. Add your first task!</p>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>

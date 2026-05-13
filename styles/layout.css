@@ -1,0 +1,44 @@
+.app {
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+
+  padding: 40px 20px;
+}
+
+.todo {
+  width: 100%;
+  max-width: 600px;
+}
+
+.todo__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 24px;
+}
+
+.todo__title {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.todo {
+  padding: var(--space-lg);
+
+  border-radius: var(--radius-lg);
+
+  background-color: var(--color-surface);
+
+  box-shadow: var(--shadow-sm);
+}
+
+.todo__form {
+  display: flex;
+  gap: var(--space-md);
+
+  margin-bottom: var(--space-lg);
+}
