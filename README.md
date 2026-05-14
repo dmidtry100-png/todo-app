@@ -1,42 +1,34 @@
 # Todo App
 
-Modern Todo App built with Vanilla JavaScript.
+Приложение Todo App созданное на чистом JavaScript
 
-## Features
+## Функции
 
-- Add tasks
-- Delete tasks
-- Edit tasks
-- Complete tasks
-- Filter tasks
-- Dark / Light theme
-- LocalStorage support
-- Task counters
-- Empty state
-- Animations
+- Добавление задач
+- Удаление задач
+- Редактирование задач
+- Выполнение задач
+- Фильтрация задач
+- Темная/светлая тема
+- Поддержка LocalStorage
+- Счетчики задач
+- Пустое состояние
+- Анимация
 
-## Technologies
+## Технологии
 
 - HTML5
 - CSS3
-- JavaScript (ES6 Modules)
-
-## Live Demo
-
-Add your link here after deploy.
-
-## Screenshot
-
-Add screenshot here.
+- JavaScript (модули ES6)
 
 ## Live Demo
 
  https://dmidtry100-png.github.io/Todo-app/
 
-## Screenshot
+## Скриншот
 
 ![Todo App](./screenshot.png)
 
-## Author
+## Автор
 
-Dmitry
+Дмитрий 
